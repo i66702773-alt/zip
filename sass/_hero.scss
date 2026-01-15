@@ -1,0 +1,25 @@
+.hero {
+  background-image: url("../images/Bitmap.png") center/cover no-repeat;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  color: white;
+
+  h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  p {
+    width: 450px;
+    margin-bottom: 30px;
+  }
+  .button {
+    background: #0e8784;
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+}

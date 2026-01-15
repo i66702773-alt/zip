@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fefcf7;
+  color: #333;
+}
+
+.container {
+  width: 1440px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.header {
+  padding: 20px 0;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+}
+
+.hero {
+  background: url("../images/hero.png") center/cover no-repeat;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  color: white;
+
+  h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    width: 450px;
+    margin-bottom: 30px;
+  }
+
+  button {
+    background: #0e8784;
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+}
+
+.products {
+  margin: 100px auto;
+  text-align: center;
+  padding-left: 450px;
+
+  h2 {
+    margin-bottom: 60px;
+    font-size: 32px;
+  }
+
+  .product {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    text-align: left;
+
+    img {
+      width: 200px;
+    }
+  }
+}
+
+.why {
+  background: #2c343e;
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+
+  .why-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+  }
+
+  .box {
+    background: #0e8784;
+    padding: 30px;
+    width: 250px;
+    border-radius: 8px;
+  }
+}
+
+.steps {
+  margin: 100px auto;
+
+  h2 {
+    margin-bottom: 40px;
+  }
+
+  .step {
+    margin-bottom: 30px;
+
+    span {
+      font-size: 40px;
+      color: #fdd6ba;
+      font-weight: bold;
+    }
+  }
+
+  button {
+    margin-top: 40px;
+    background: #0e8784;
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 6px;
+  }
+}
+
+.footer {
+  background: #2c343e;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.wrapper {
+  color: black;
+}
+
+.img-one {
+  padding-left: 650px;
+  width: 1284px;
+  margin-bottom: 499px;
+}
+
+.h2 {
+  text-align: center;
+  padding-right: 320px;
+}

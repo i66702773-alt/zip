@@ -1,0 +1,24 @@
+.steps {
+  margin: 100px auto;
+
+  h2 {
+    margin-bottom: 40px;
+  }
+  .step {
+    margin-bottom: 30px;
+
+    span {
+      font-size: 40px;
+      color: #fdd6ba;
+      font-weight: bold;
+    }
+  }
+  button {
+    margin-top: 40px;
+    background: #0e8784;
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 6px;
+  }
+}
